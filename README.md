@@ -39,6 +39,22 @@
 
 `Lua` · `Hyprland` · `Arch Linux`
 
+### [NeoPad](https://github.com/T1xnik/NeoPad)
+
+Мини-редактор кода в стиле Neovim на Python: подсветка Python, C++, Rust, C#,
+HTML, JavaScript и CSS, запуск кода и нативное окно GTK3 + WebKit2GTK.
+Работает локально, без внешних зависимостей.
+
+`Python` · `GTK3` · `WebKit2GTK` · `CodeMirror`
+
+### [MouseForge](https://github.com/T1xnik/mouseforge)
+
+Локальный конфигуратор DPI и подсветки игровых мышей: Attack Shark,
+Logitech HID++, ARDOR/Compx и устройства с JSON-профилем. Работает через
+`/dev/hidraw`, без облака и драйверов в ядре.
+
+`Python` · `HID` · `Linux` · `JSON`
+
 ---
 
 ## Чем полезен
