@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1220"/>
+    <stop offset="1" stop-color="#1e293b"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="0" y="0" width="640" height="300" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect x="0" y="0" width="640" height="300" rx="26" fill="url(#bg)"/>
+  <circle cx="590" cy="20" r="150" fill="#ec4899" fill-opacity="0.16"/>
+</g>
+<rect x="36" y="38" width="54" height="54" rx="16" fill="#ec4899"/>
+<text x="63" y="74" font-family="DejaVu Sans" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">AC</text>
+<text x="108" y="72" font-family="DejaVu Sans" font-size="30" font-weight="bold" fill="#ffffff">ARCH-Config-Lua</text>
+<text x="108" y="99" font-family="DejaVu Sans" font-size="16" fill="#f9a8d4">Конфиг Hyprland</text>
+<text x="36" y="155" font-family="DejaVu Sans" font-size="18" fill="#cbd5e1">Конфиг Hyprland для Arch Linux</text>
+<text x="36" y="183" font-family="DejaVu Sans" font-size="18" fill="#cbd5e1">и CachyOS: прозрачность, обои</text>
+<text x="36" y="211" font-family="DejaVu Sans" font-size="18" fill="#cbd5e1">и визуальные улучшения.</text>
+<rect x="36" y="250" width="52" height="30" rx="15" fill="#ec4899" fill-opacity="0.16" stroke="#ec4899" stroke-opacity="0.6"/><text x="62" y="270" font-family="DejaVu Sans" font-size="13.5" fill="#f9a8d4" text-anchor="middle">Lua</text>
+<rect x="98.0" y="250" width="92" height="30" rx="15" fill="#ec4899" fill-opacity="0.16" stroke="#ec4899" stroke-opacity="0.6"/><text x="144" y="270" font-family="DejaVu Sans" font-size="13.5" fill="#f9a8d4" text-anchor="middle">Hyprland</text>
+<rect x="200.0" y="250" width="68" height="30" rx="15" fill="#ec4899" fill-opacity="0.16" stroke="#ec4899" stroke-opacity="0.6"/><text x="234" y="270" font-family="DejaVu Sans" font-size="13.5" fill="#f9a8d4" text-anchor="middle">Linux</text>
+<text x="600" y="272" font-family="DejaVu Sans" font-size="24" fill="#f9a8d4" text-anchor="end">→</text>
+</svg>

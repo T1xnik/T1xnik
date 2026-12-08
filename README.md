@@ -24,36 +24,29 @@
 
 ## Проекты
 
-### [StudentHub](https://github.com/T1xnik/Journal-Universel-Versual)
-
-Неофициальный десктопный клиент электронного журнала на PySide6: расписание,
-домашние задания, оценки, рейтинг группы и профиль в одном окне.
-Тёмная и светлая темы, RU/EN, локальный кэш, аккуратная работа с rate-limit.
-
-`Python` · `PySide6` · `httpx` · `pydantic`
-
-### [ARCH-Config-Lua](https://github.com/T1xnik/ARCH-Config-Lua)
-
-Рабочий конфиг Hyprland для Arch Linux и CachyOS: прозрачность, обои и
-визуальные улучшения. Проверено на Hyprland 0.39+.
-
-`Lua` · `Hyprland` · `Arch Linux`
-
-### [NeoPad](https://github.com/T1xnik/NeoPad)
-
-Мини-редактор кода в стиле Neovim на Python: подсветка Python, C++, Rust, C#,
-HTML, JavaScript и CSS, запуск кода и нативное окно GTK3 + WebKit2GTK.
-Работает локально, без внешних зависимостей.
-
-`Python` · `GTK3` · `WebKit2GTK` · `CodeMirror`
-
-### [MouseForge](https://github.com/T1xnik/mouseforge)
-
-Локальный конфигуратор DPI и подсветки игровых мышей: Attack Shark,
-Logitech HID++, ARDOR/Compx и устройства с JSON-профилем. Работает через
-`/dev/hidraw`, без облака и драйверов в ядре.
-
-`Python` · `HID` · `Linux` · `JSON`
+<table>
+  <tr>
+    <td width="48%" valign="top">
+      <a href="https://github.com/T1xnik/NeoPad"><img src="assets/cards/neopad.png" alt="NeoPad" width="100%"></a>
+    </td>
+    <td width="4%"></td>
+    <td width="48%" valign="top">
+      <a href="https://github.com/T1xnik/mouseforge"><img src="assets/cards/mouseforge.png" alt="MouseForge" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3"><br></td>
+  </tr>
+  <tr>
+    <td width="48%" valign="top">
+      <a href="https://github.com/T1xnik/Journal-Universel-Versual"><img src="assets/cards/studenthub.png" alt="StudentHub" width="100%"></a>
+    </td>
+    <td width="4%"></td>
+    <td width="48%" valign="top">
+      <a href="https://github.com/T1xnik/ARCH-Config-Lua"><img src="assets/cards/arch-config.png" alt="ARCH-Config-Lua" width="100%"></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
